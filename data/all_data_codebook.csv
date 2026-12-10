@@ -3,9 +3,13 @@ iso3,World Bank,,ISO 3166-1 alpha-3 country code (merge key),100.0,100.0,2000,20
 country,World Bank,,Country name (World Bank spelling),100.0,100.0,2000,2025
 region,World Bank,,World Bank region (current). Afghanistan and Pakistan are NOT in South Asia here; use south_asia,100.0,100.0,2000,2025
 income_group,World Bank,,"World Bank income group (today's classification, applied to every year)",100.0,100.0,2000,2025
+income_group_hist,World Bank OGHIST,Country Analytical History,"World Bank income group as classified for that year (calendar data year, e.g. 2000 = FY02). NaN if not classified",97.7,98.6,2000,2025
+income_group_2000,World Bank OGHIST,Country Analytical History,"World Bank income group in 2000 (first panel year), fixed for all years; today's group if not classified in 2000",100.0,100.0,2000,2025
 lending_type,World Bank,,World Bank lending category (IDA / IBRD / Blend),100.0,100.0,2000,2025
 south_asia,Project,,True for the traditional 8 South Asian countries (AFG BGD BTN IND LKA MDV NPL PAK),100.0,100.0,2000,2025
-developing,Project,,"True if income_group is Low, Lower middle or Upper middle income",100.0,100.0,2000,2025
+developing,Project,,"True if income_group (today's) is Low, Lower middle or Upper middle income",100.0,100.0,2000,2025
+developing_hist,Project,,"True if income_group_hist (that year's) is Low, Lower middle or Upper middle income",100.0,100.0,2000,2025
+developing_2000,Project,,"True if income_group_2000 is Low, Lower middle or Upper middle income",100.0,100.0,2000,2025
 year,,,Year,100.0,100.0,2000,2025
 gdp_pc_ppp,World Bank WDI,NY.GDP.PCAP.PP.KD,"GDP per capita, PPP (constant 2021 international $)",90.4,94.7,2000,2025
 gdp_pc_usd,World Bank WDI,NY.GDP.PCAP.KD,GDP per capita (constant 2015 US$),94.7,97.3,2000,2025
