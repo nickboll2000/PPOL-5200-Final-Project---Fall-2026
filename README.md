@@ -36,5 +36,21 @@ https://drive.google.com/drive/folders/1JjMX2Cq9TwHI6toWaGyeAvh2IYUuRIjL?usp=dri
 | [07_q2_girls_education_lfp](code/07_q2_girls_education_lfp.ipynb) | | `data/all_data.csv` | `output/q2_fig1_face_value.png`, `output/q2_fig2_region_agri.png`, `output/q2_fig3_high_edu_low_lfp.png`, `output/q2_regression_table.tex`, `output/q2_sample_by_region.csv`, `output/q2_high_edu_low_lfp.csv` |
 
 ## How to run
+1. Clone or download the repository and open it in Jupyter. Keep the
+   folder structure intact.
+2. Use a Python environment with the packages imported by the notebooks. See
+   'requirements.txt' for full list of required packages.
+3. **To rebuild the merged dataset:** Place the raw inputs (shared through
+   Google Drive) in `data/` using the filenames listed in the notebook table. Run notebooks
+   `01`–`04` in order. Notebooks `01` and `03` need internet access to retrieve data
+   from the World Bank and UNESCO APIs.
+4. To reproduce regional maps and statistical analyses, run Notebooks '05'-'07'. 
 
 ## Final report
+Shared link to Papeeria project: https://www.papeeria.com/join?token_id=15717bbc-a510-4c75-82e7-327bb14b86d9&retry=3
+
+The Final Report examines whether internet usage is associated with lower-secondary
+education completion and how female education completion related to female labor
+force participation. It presents the background literature, research questions, methods, 
+and results alongside selected figures produced from the notebooks. A PDF of the Final Report
+was submitted to Canvas on 12/11/26. 
