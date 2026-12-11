@@ -2,7 +2,26 @@
 
 ## Data
 
+The analysis uses country-year data from the World Bank, the International
+Telecommunication Union (ITU), and the UNESCO Institute for Statistics
+(UIS). The World Bank provides control variables, the ITU provides internet
+use indicators, and UNESCO UIS provides education related indicators. The project
+also uses historical income classifications and Esri's *World Countries
+(Generalized)* boundary files for the regional maps.
+
+The merged dataset is `data/all_data.csv`. See
+`data/all_data_codebook.csv` for variable definitions and sources.
+Raw inputs are available in the shared Google Drive folder:
+https://drive.google.com/drive/folders/1JjMX2Cq9TwHI6toWaGyeAvh2IYUuRIjL?usp=drive_link
+
 ## Repo structure
+
+| Folder/File | Contents |
+| --- | --- |
+| `code/` | Jupyter notebooks for data preparation, mapping, and statistical analysis |
+| `data/` | Input files, cleaned datasets, codebooks, and country boundaries |
+| `output/` | Generated figures, regression tables, maps, and summary files |
+| `requirements.txt` | List of all required packages and versions needed to run all code |
 
 ## Notebooks
 
