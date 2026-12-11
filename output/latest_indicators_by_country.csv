@@ -1,0 +1,218 @@
+iso3,country,region,internet_users_pct,internet_users_pct_year,compl_lowersec_mod,compl_lowersec_mod_year,female_lfp,female_lfp_year
+ASM,American Samoa,East Asia & Pacific,,,,,,
+AUS,Australia,East Asia & Pacific,96.13140106,2024,,,62.513,2025
+BRN,Brunei Darussalam,East Asia & Pacific,96.29828801,2024,,,54.436,2025
+KHM,Cambodia,East Asia & Pacific,68.47530365,2024,59.02999877929688,2024,77.351,2025
+CHN,China,East Asia & Pacific,91.8,2025,94.30999755859376,2024,59.148,2025
+FJI,Fiji,East Asia & Pacific,74.7052002,2024,95.41000366210938,2024,38.451,2025
+PYF,French Polynesia,East Asia & Pacific,72.70389531,2017,,,46.628,2025
+GUM,Guam,East Asia & Pacific,80.50546556,2017,,,56.52,2025
+HKG,"Hong Kong SAR, China",East Asia & Pacific,95.75536971,2024,,,51.805,2025
+IDN,Indonesia,East Asia & Pacific,77.63236222,2025,90.70999908447266,2024,53.72,2025
+JPN,Japan,East Asia & Pacific,85.54153081,2024,,,55.905,2025
+KIR,Kiribati,East Asia & Pacific,89.44029999,2024,80.69999694824219,2024,,
+PRK,"Korea, Dem. People's Rep.",East Asia & Pacific,0.0,2004,,,77.713,2025
+KOR,"Korea, Rep.",East Asia & Pacific,96.09182149,2025,,,56.782,2025
+LAO,Lao PDR,East Asia & Pacific,65.59269714,2024,54.18999862670898,2024,61.56,2025
+MAC,"Macao SAR, China",East Asia & Pacific,89.82640076,2024,,,63.098,2025
+MYS,Malaysia,East Asia & Pacific,98.28006046,2025,98.5,2024,51.643,2025
+MHL,Marshall Islands,East Asia & Pacific,65.915802,2024,,,,
+FSM,"Micronesia, Fed. Sts.",East Asia & Pacific,39.52360153,2024,,,,
+MNG,Mongolia,East Asia & Pacific,85.12349701,2024,97.9000015258789,2024,51.458,2025
+MMR,Myanmar,East Asia & Pacific,45.4477005,2020,52.65999984741211,2024,40.941,2025
+NRU,Naoero,East Asia & Pacific,83.01170349,2024,,,,
+NCL,New Caledonia,East Asia & Pacific,82.0058408,2017,,,51.067,2025
+NZL,New Zealand,East Asia & Pacific,93.51930237,2024,,,66.077,2025
+MNP,Northern Mariana Islands,East Asia & Pacific,,,,,,
+PLW,Palau,East Asia & Pacific,83.92549896,2024,,,,
+PNG,Papua New Guinea,East Asia & Pacific,18.81159973,2024,36.2400016784668,2024,50.822,2025
+PHL,Philippines,East Asia & Pacific,67.26300914,2024,82.62999725341797,2024,50.489,2025
+WSM,Samoa,East Asia & Pacific,21.20000076,2014,97.1999969482422,2024,30.739,2025
+SGP,Singapore,East Asia & Pacific,97.36776388,2025,,,63.569,2025
+SLB,Solomon Islands,East Asia & Pacific,29.04070091,2024,,,82.337,2025
+THA,Thailand,East Asia & Pacific,92.2589385,2025,91.63999938964844,2024,58.963,2025
+TLS,Timor-Leste,East Asia & Pacific,35.04199982,2021,66.1500015258789,2024,61.676,2025
+TON,Tonga,East Asia & Pacific,67.4417038,2024,87.12000274658203,2024,42.347,2025
+TUV,Tuvalu,East Asia & Pacific,35.20000076,2017,84.36000061035156,2024,,
+VUT,Vanuatu,East Asia & Pacific,22.35140038,2015,45.04999923706055,2024,53.314,2025
+VNM,Viet Nam,East Asia & Pacific,87.12,2025,86.66000366210938,2024,68.551,2025
+ALB,Albania,Europe & Central Asia,85.86389923,2024,96.8499984741211,2024,58.567,2025
+AND,Andorra,Europe & Central Asia,94.39759827,2024,,,,
+ARM,Armenia,Europe & Central Asia,83.42620684,2024,99.0,2024,51.057,2025
+AUT,Austria,Europe & Central Asia,91.92573373,2025,,,55.059,2025
+AZE,Azerbaijan,Europe & Central Asia,90.80000181,2025,96.01000213623048,2024,60.759,2025
+BLR,Belarus,Europe & Central Asia,95.5295344,2025,98.9800033569336,2024,56.769,2025
+BEL,Belgium,Europe & Central Asia,96.46077578,2025,,,49.78,2025
+BIH,Bosnia and Herzegovina,Europe & Central Asia,90.10842515,2025,98.58999633789062,2024,39.241,2025
+BGR,Bulgaria,Europe & Central Asia,79.68352221,2025,,,50.376,2025
+CHI,Channel Islands,Europe & Central Asia,,,,,49.249,2025
+HRV,Croatia,Europe & Central Asia,85.90072913,2025,,,47.377,2025
+CYP,Cyprus,Europe & Central Asia,89.60099246,2024,,,61.213,2025
+CZE,Czechia,Europe & Central Asia,88.46604907,2025,,,53.456,2025
+DNK,Denmark,Europe & Central Asia,99.76915157,2024,,,60.792,2025
+EST,Estonia,Europe & Central Asia,92.23796204,2024,,,60.984,2025
+FRO,Faroe Islands,Europe & Central Asia,97.58195894,2017,,,,
+FIN,Finland,Europe & Central Asia,94.12793151,2025,,,56.493,2025
+FRA,France,Europe & Central Asia,89.58614784,2025,,,51.48,2025
+GEO,Georgia,Europe & Central Asia,83.79855689,2024,98.66999816894533,2024,56.697,2025
+DEU,Germany,Europe & Central Asia,94.58132765,2025,,,55.288,2025
+GIB,Gibraltar,Europe & Central Asia,94.44447158,2016,,,,
+GRC,Greece,Europe & Central Asia,89.15316116,2025,,,44.666,2025
+GRL,Greenland,Europe & Central Asia,69.48246178,2017,,,,
+HUN,Hungary,Europe & Central Asia,92.80462302,2025,,,54.312,2025
+ISL,Iceland,Europe & Central Asia,98.209198,2024,,,70.012,2025
+IRL,Ireland,Europe & Central Asia,97.18769836,2024,,,59.755,2025
+IMN,Isle of Man,Europe & Central Asia,,,,,,
+ITA,Italy,Europe & Central Asia,90.31610826,2025,,,40.806,2025
+KAZ,Kazakhstan,Europe & Central Asia,93.39167254,2024,99.56999969482422,2024,62.649,2025
+XKX,Kosovo,Europe & Central Asia,89.44303197,2018,,,,
+KGZ,Kyrgyz Republic,Europe & Central Asia,92.0286026,2024,98.63999938964844,2024,44.136,2025
+LVA,Latvia,Europe & Central Asia,94.42774547,2025,,,55.248,2025
+LIE,Liechtenstein,Europe & Central Asia,98.2641983,2024,,,,
+LTU,Lithuania,Europe & Central Asia,89.16116293,2024,,,57.668,2025
+LUX,Luxembourg,Europe & Central Asia,99.12902211,2025,,,57.474,2025
+MDA,Moldova,Europe & Central Asia,77.3687973,2024,96.77999877929688,2024,72.33,2025
+MCO,Monaco,Europe & Central Asia,99.04489899,2024,,,,
+MNE,Montenegro,Europe & Central Asia,94.10788648,2025,97.91000366210938,2024,51.246,2025
+NLD,Netherlands,Europe & Central Asia,97.00679779,2024,,,62.71,2025
+MKD,North Macedonia,Europe & Central Asia,93.1,2025,97.62000274658205,2024,42.742,2025
+NOR,Norway,Europe & Central Asia,99.0,2024,,,62.086,2025
+POL,Poland,Europe & Central Asia,89.65309231,2025,,,51.612,2025
+PRT,Portugal,Europe & Central Asia,89.45162427,2025,,,54.628,2025
+ROU,Romania,Europe & Central Asia,93.15054174,2025,,,41.807,2025
+RUS,Russian Federation,Europe & Central Asia,95.56605136,2025,,,54.546,2025
+SMR,San Marino,Europe & Central Asia,97.35220337,2024,,,,
+SRB,Serbia,Europe & Central Asia,90.04391844,2025,98.81999969482422,2024,52.629,2025
+SVK,Slovak Republic,Europe & Central Asia,89.82507032,2024,,,55.127,2025
+SVN,Slovenia,Europe & Central Asia,91.56706052,2025,,,52.297,2025
+ESP,Spain,Europe & Central Asia,96.30618568,2025,,,52.825,2025
+SWE,Sweden,Europe & Central Asia,95.76629783,2025,,,61.537,2025
+CHE,Switzerland,Europe & Central Asia,97.32103855,2025,,,62.223,2025
+TJK,Tajikistan,Europe & Central Asia,55.79339981,2024,97.02999877929688,2024,21.897,2025
+TUR,Turkiye,Europe & Central Asia,89.77024003,2025,97.23999786376952,2024,37.145,2025
+TKM,Turkmenistan,Europe & Central Asia,17.99029922,2016,99.6999969482422,2024,38.242,2025
+UKR,Ukraine,Europe & Central Asia,82.47489929,2024,98.87000274658205,2024,47.738,2021
+GBR,United Kingdom,Europe & Central Asia,95.4720993,2024,,,57.333,2025
+UZB,Uzbekistan,Europe & Central Asia,89.50550079,2024,98.58999633789062,2024,41.178,2025
+ATG,Antigua and Barbuda,Latin America & Caribbean,72.73040009,2024,,,,
+ARG,Argentina,Latin America & Caribbean,89.66715228,2024,79.54000091552734,2024,52.469,2025
+ABW,Aruba,Latin America & Caribbean,97.17,2017,,,,
+BHS,"Bahamas, The",Latin America & Caribbean,92.47270203,2024,,,70.728,2025
+BRB,Barbados,Latin America & Caribbean,70.36470032,2024,,,61.03,2025
+BLZ,Belize,Latin America & Caribbean,80.00582262,2024,,,46.472,2025
+BOL,Bolivia,Latin America & Caribbean,79.70469666,2024,95.12000274658205,2024,72.868,2025
+BRA,Brazil,Latin America & Caribbean,84.92315026,2025,88.69999694824219,2024,53.411,2025
+VGB,British Virgin Islands,Latin America & Caribbean,77.70426829,2017,,,,
+CYM,Cayman Islands,Latin America & Caribbean,81.06769325,2017,,,,
+CHL,Chile,Latin America & Caribbean,95.590243,2024,,,52.887,2025
+COL,Colombia,Latin America & Caribbean,79.34543299,2024,80.44000244140625,2024,51.624,2025
+CRI,Costa Rica,Latin America & Caribbean,89.95280918,2025,,,46.017,2025
+CUB,Cuba,Latin America & Caribbean,70.47699738,2024,95.81999969482422,2024,39.974,2025
+CUW,Curacao,Latin America & Caribbean,68.12721625,2017,,,,
+DMA,Dominica,Latin America & Caribbean,82.04689789,2024,,,,
+DOM,Dominican Republic,Latin America & Caribbean,91.0022446,2024,88.56999969482422,2024,53.655,2025
+ECU,Ecuador,Latin America & Caribbean,80.07074816,2025,96.0500030517578,2024,52.386,2025
+SLV,El Salvador,Latin America & Caribbean,82.24387,2025,76.98999786376953,2024,49.052,2025
+GRD,Grenada,Latin America & Caribbean,70.16159821,2024,,,,
+GTM,Guatemala,Latin America & Caribbean,60.22140121,2024,57.40000152587891,2024,38.324,2025
+GUY,Guyana,Latin America & Caribbean,83.00080109,2024,,,47.35,2025
+HTI,Haiti,Latin America & Caribbean,47.8614006,2024,39.56000137329102,2024,58.337,2025
+HND,Honduras,Latin America & Caribbean,58.62269974,2024,56.61999893188477,2024,39.59,2025
+JAM,Jamaica,Latin America & Caribbean,90.10870361,2024,97.16000366210938,2024,63.033,2025
+MEX,Mexico,Latin America & Caribbean,83.12233799,2024,88.9800033569336,2024,47.45,2025
+NIC,Nicaragua,Latin America & Caribbean,61.39550018,2024,50.66999816894531,2024,51.253,2025
+PAN,Panama,Latin America & Caribbean,72.77149963,2024,,,54.936,2025
+PRY,Paraguay,Latin America & Caribbean,85.35536962,2025,81.4000015258789,2024,59.011,2025
+PER,Peru,Latin America & Caribbean,81.95705992,2024,92.62999725341795,2024,65.044,2025
+PRI,Puerto Rico (US),Latin America & Caribbean,87.29178106,2022,,,36.853,2025
+SXM,Sint Maarten (Dutch part),Latin America & Caribbean,,,,,,
+KNA,St. Kitts and Nevis,Latin America & Caribbean,76.88400269,2024,,,,
+LCA,St. Lucia,Latin America & Caribbean,68.20500183,2024,98.04000091552734,2024,61.995,2025
+MAF,St. Martin (French part),Latin America & Caribbean,,,,,,
+VCT,St. Vincent and the Grenadines,Latin America & Caribbean,76.19010162,2024,,,59.217,2025
+SUR,Suriname,Latin America & Caribbean,87.4,2023,60.77000045776367,2024,44.915,2025
+TTO,Trinidad and Tobago,Latin America & Caribbean,82.15989685,2024,,,47.77,2025
+TCA,Turks and Caicos Islands,Latin America & Caribbean,,,,,,
+URY,Uruguay,Latin America & Caribbean,91.99109007,2024,,,57.255,2025
+VEN,"Venezuela, RB",Latin America & Caribbean,76.67890167,2024,69.6500015258789,2024,37.098,2025
+VIR,Virgin Islands (U.S.),Latin America & Caribbean,64.3774943,2017,,,52.768,2025
+AFG,Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan",16.09499931,2024,,,5.086,2025
+DZA,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",77.4178009,2024,72.5999984741211,2024,14.142,2025
+BHR,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",100.0,2024,,,42.294,2025
+DJI,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",65.29889679,2024,66.88999938964844,2024,19.365,2025
+EGY,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",74.64839935,2024,88.08000183105469,2024,18.455,2025
+IRN,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",85.3404007,2024,91.5199966430664,2024,14.013,2025
+IRQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",81.47450256,2024,51.63999938964844,2024,10.937,2025
+ISR,Israel,"Middle East, North Africa, Afghanistan & Pakistan",88.18242225,2024,,,62.278,2025
+JOR,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",95.62244985,2024,93.0,2024,16.029,2025
+KWT,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",100.0,2025,,,47.2,2025
+LBN,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",80.63400269,2024,,,22.234,2023
+LBY,Libya,"Middle East, North Africa, Afghanistan & Pakistan",81.95449829,2024,,,32.995,2025
+MLT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",93.86029816,2024,,,55.799,2025
+MAR,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",91.18130964,2024,47.2400016784668,2024,19.696,2025
+OMN,Oman,"Middle East, North Africa, Afghanistan & Pakistan",95.25174678,2024,,,29.958,2025
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",57.25275059,2024,55.04000091552734,2024,24.046,2025
+QAT,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",98.08540344,2024,,,61.85,2025
+SAU,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",100.0,2024,,,33.573,2025
+SYR,Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan",33.77000046,2018,52.11000061035156,2024,12.727,2025
+TUN,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",77.7,2025,,,26.497,2025
+ARE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",100.0,2025,,,53.027,2025
+PSE,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",86.63765334,2023,94.3000030517578,2024,18.934,2022
+YEM,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",17.49099922,2019,57.72000122070313,2024,4.663,2025
+BMU,Bermuda,North America,98.37,2017,,,,
+CAN,Canada,North America,94.353302,2024,,,60.204,2025
+USA,United States,North America,94.69380188,2024,,,56.343,2025
+BGD,Bangladesh,South Asia,53.42171316,2024,74.19999694824219,2024,38.649,2025
+BTN,Bhutan,South Asia,91.27739716,2024,87.04000091552734,2024,56.7,2025
+IND,India,South Asia,70.0,2025,89.81999969482422,2024,32.425,2025
+MDV,Maldives,South Asia,85.23999786,2024,97.4000015258789,2024,40.732,2025
+NPL,Nepal,South Asia,46.32189941,2024,81.27999877929688,2024,27.473,2025
+LKA,Sri Lanka,South Asia,49.9,2024,,,30.992,2025
+AGO,Angola,Sub-Saharan Africa,40.70479965,2024,41.65999984741211,2024,72.224,2025
+BEN,Benin,Sub-Saharan Africa,33.98379898,2024,37.34999847412109,2024,75.164,2025
+BWA,Botswana,Sub-Saharan Africa,57.45950036,2024,92.72000122070312,2024,63.708,2025
+BFA,Burkina Faso,Sub-Saharan Africa,28.25270081,2024,42.13000106811523,2024,64.074,2025
+BDI,Burundi,Sub-Saharan Africa,8.595999718,2024,32.29000091552734,2024,79.498,2025
+CPV,Cabo Verde,Sub-Saharan Africa,74.73519897,2024,,,50.47,2025
+CMR,Cameroon,Sub-Saharan Africa,46.25880051,2024,49.04999923706055,2024,56.595,2025
+CAF,Central African Republic,Sub-Saharan Africa,13.78250027,2024,13.82999992370605,2024,65.464,2025
+TCD,Chad,Sub-Saharan Africa,12.62689972,2024,19.43000030517578,2024,47.301,2025
+COM,Comoros,Sub-Saharan Africa,32.51750183,2024,62.4900016784668,2024,47.649,2025
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa,19.67350006,2024,54.04000091552734,2024,61.848,2025
+COG,"Congo, Rep.",Sub-Saharan Africa,47.25159836,2024,62.27000045776367,2024,65.576,2025
+CIV,Cote d'Ivoire,Sub-Saharan Africa,41.43219902,2024,40.97000122070313,2024,59.454,2025
+GNQ,Equatorial Guinea,Sub-Saharan Africa,63.29930115,2024,31.8799991607666,2024,52.616,2025
+ERI,Eritrea,Sub-Saharan Africa,14.34939957,2020,,,72.838,2025
+SWZ,Eswatini,Sub-Saharan Africa,63.40309906,2024,,,48.518,2025
+ETH,Ethiopia,Sub-Saharan Africa,21.94129944,2024,28.69000053405762,2024,58.456,2025
+GAB,Gabon,Sub-Saharan Africa,68.72090149,2024,46.13999938964844,2024,41.629,2025
+GMB,"Gambia, The",Sub-Saharan Africa,57.1003917,2024,56.0099983215332,2024,45.459,2025
+GHA,Ghana,Sub-Saharan Africa,72.17569733,2024,64.55000305175781,2024,55.265,2025
+GIN,Guinea,Sub-Saharan Africa,33.30469894,2024,41.22999954223633,2024,42.646,2025
+GNB,Guinea-Bissau,Sub-Saharan Africa,29.77739906,2024,16.13999938964844,2024,60.287,2025
+KEN,Kenya,Sub-Saharan Africa,34.97622513,2024,59.65000152587891,2024,63.036,2025
+LSO,Lesotho,Sub-Saharan Africa,51.79660034,2024,42.88999938964844,2024,48.091,2025
+LBR,Liberia,Sub-Saharan Africa,32.23360062,2024,22.34000015258789,2024,72.029,2025
+MDG,Madagascar,Sub-Saharan Africa,18.67790031,2024,28.13999938964844,2024,82.913,2025
+MWI,Malawi,Sub-Saharan Africa,18.96159935,2024,29.04000091552734,2024,58.18,2025
+MLI,Mali,Sub-Saharan Africa,36.80149841,2024,26.22999954223633,2024,52.842,2025
+MRT,Mauritania,Sub-Saharan Africa,45.77939987,2024,40.86000061035156,2024,26.18,2025
+MUS,Mauritius,Sub-Saharan Africa,73.30793533,2024,93.06999969482422,2024,47.462,2025
+MOZ,Mozambique,Sub-Saharan Africa,20.52729988,2024,18.78000068664551,2024,77.09,2025
+NAM,Namibia,Sub-Saharan Africa,64.87460327,2024,55.36000061035156,2024,54.918,2025
+NER,Niger,Sub-Saharan Africa,39.46909388,2025,36.31999969482422,2024,72.776,2025
+NGA,Nigeria,Sub-Saharan Africa,41.21139908,2024,66.11000061035156,2024,80.7,2025
+RWA,Rwanda,Sub-Saharan Africa,31.70330048,2024,34.18000030517578,2024,57.304,2025
+STP,Sao Tome and Principe,Sub-Saharan Africa,59.11759949,2024,88.43000030517578,2024,22.749,2025
+SEN,Senegal,Sub-Saharan Africa,62.25700961,2024,37.06999969482422,2024,38.216,2025
+SYC,Seychelles,Sub-Saharan Africa,87.81800079,2024,,,,
+SLE,Sierra Leone,Sub-Saharan Africa,25.10499954,2024,45.91999816894531,2024,51.604,2025
+SOM,"Somalia, Fed. Rep.",Sub-Saharan Africa,27.94020081,2024,22.65999984741211,2024,20.7,2025
+ZAF,South Africa,Sub-Saharan Africa,78.35759735,2024,89.97000122070312,2024,49.881,2025
+SSD,South Sudan,Sub-Saharan Africa,6.671000004,2019,13.34000015258789,2024,70.393,2023
+SDN,Sudan,Sub-Saharan Africa,18.60000038,2017,40.34000015258789,2024,14.452,2022
+TZA,Tanzania,Sub-Saharan Africa,31.16209984,2024,33.11000061035156,2024,80.282,2025
+TGO,Togo,Sub-Saharan Africa,39.48320007,2024,47.5,2024,56.637,2025
+UGA,Uganda,Sub-Saharan Africa,8.949831061,2024,28.68000030517578,2024,75.595,2025
+ZMB,Zambia,Sub-Saharan Africa,29.7,2025,49.38999938964844,2024,56.426,2025
+ZWE,Zimbabwe,Sub-Saharan Africa,41.64279938,2024,76.01000213623047,2024,62.155,2025

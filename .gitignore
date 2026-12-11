@@ -1,0 +1,5 @@
+# macOS folder metadata
+.DS_Store
+
+# Jupyter autosaves
+.ipynb_checkpoints/
