@@ -33,13 +33,13 @@ https://drive.google.com/drive/folders/1JjMX2Cq9TwHI6toWaGyeAvh2IYUuRIjL?usp=dri
 | [04_merge_data](code/04_merge_data.ipynb) | Reads the three csv files, merges them using year + iso3 and write the merged data and codebook | The three CSVs and codebooks above, `data/OGHIST_2026_10_08.xlsx` | `data/all_data.csv`, `data/all_data_codebook.csv` |
 | [05_regional_maps](code/05_regional_maps.ipynb) | Joins `data/all_data.csv` with `data/World_Countries_Generalized.*` to generate and export regional maps | `data/all_data.csv`, `data/World_Countries_Generalized.*` | `output/latest_indicators_by_country.csv`, `output/map_*.png` (7) |
 | [06_q1_internet_completion](code/06_q1_internet_completion.ipynb) |  | `data/all_data.csv` | `output/fig_*.png` (5), `output/table_main.tex`, `output/table_robust.tex`, `output/table1_clustered.tex` |
-| [07_q2_girls_education_lfp](code/07_q2_girls_education_lfp.ipynb) | Regression analysis, writes latex tables and charts in outputs | `data/all_data.csv` | `output/q2_fig1_face_value.png`, `output/q2_fig2_region_agri.png`, `output/q2_fig3_high_edu_low_lfp.png`, `output/q2_regression_table.tex`, `output/q2_sample_by_region.csv`, `output/q2_high_edu_low_lfp.csv` |
+| [07_q2_girls_education_lfp](code/07_q2_girls_education_lfp.ipynb) | Regression analysis for Question 2, writes latex tables and charts in outputs | `data/all_data.csv` | `output/q2_fig1_face_value.png`, `output/q2_fig2_region_agri.png`, `output/q2_fig3_high_edu_low_lfp.png`, `output/q2_regression_table.tex`, `output/q2_sample_by_region.csv`, `output/q2_high_edu_low_lfp.csv` |
 
 ## How to run
 1. Clone or download the repository and open it in Jupyter. Keep the
    folder structure intact.
 2. Use a Python environment with the packages imported by the notebooks. See
-   'requirements.txt' for full list of required packages.
+   'requirements.txt' for full list of required packages. This can be done running `pip install -r requirements.txt` from the terminal.
 3. **To rebuild the merged dataset:** Place the raw inputs (shared through
    Google Drive) in `data/` using the filenames listed in the notebook table. Run notebooks
    `01`–`04` in order. Notebooks `01` and `03` need internet access to retrieve data
